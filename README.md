@@ -1,0 +1,2 @@
+# KNN-Naive-Bayes-y-rboles-de-Decisi-n-en-la-Detecci-n-de-Tumores-Cancer-genos
+Análisis de algoritmos (KNN, Naive Bayes, Árboles de Decisión) para la detección de tumores de mama. Se explora el dataset, se implementan y optimizan los modelos, y se comparan métricas de rendimiento como precisión, sensibilidad y F1-Score. El objetivo es identificar el mejor modelo para clasificar tumores benignos y malignos
